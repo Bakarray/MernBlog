@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useAuth } from "../context/useAuth";
+import { useAuth } from "../context/useAuth.js";
 import AuthForm from "../components/AuthForm";
 
 const RegisterPage = () => {
