@@ -14,3 +14,5 @@ body {
   --color-text-light: #1f2937;
   --color-text-dark: #f3f4f6;
 }
+
+@plugin "@tailwindcss/typography";
